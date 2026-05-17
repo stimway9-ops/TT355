@@ -1,0 +1,8 @@
+[package]
+name = "lab12_packer_crackme"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "lab12"
+path = "src/main.rs"
